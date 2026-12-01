@@ -1,0 +1,36 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "itemId",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "作品id",
+      "descriptionEn": "Video id",
+      "example": "7339393672959757570",
+      "schema": {
+        "type": "string",
+        "description": "作品id/Video id",
+        "title": "Itemid"
+      }
+    },
+    {
+      "name": "region",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "地区代码，可选；影响作品所属地区，如 US",
+      "descriptionEn": "GB/JP/ID 等，默认 US。/ Region code, optional; affects content region, e.g. US/GB/JP/ID, default US.",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "地区代码，可选；影响作品所属地区，如 US/GB/JP/ID 等，默认 US。/ Region code, optional; affects content region, e.g. US/GB/JP/ID, default US.",
+        "default": "US",
+        "title": "Region"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
